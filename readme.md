@@ -30,9 +30,8 @@ Module result deserialization failed
 при выполнении molecule destroy -s podman получаю ошибку:
 Failed to find required executable "podman"
 
-Molecule нашёл сценарий, прочитал molecule.yml, дошёл до destroy.yml, вызвал модуль containers.podman.podman_container
-
-Дальше попытался вызвать бинарник podman, но не нашёл его.
+Потому что, Molecule нашёл сценарий, прочитал molecule.yml, дошёл до destroy.yml, вызвал модуль containers.podman.podman_container.
+Дальше Molecule попытался вызвать бинарник podman, но не нашёл его.
 
 ![2](screenshots/2.png)
 
